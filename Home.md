@@ -1,5 +1,5 @@
-Welcome to the AngularTraining wiki!
-[trainer GITHUB](https: //github.com/vatsank?tab=repositories)
+
+https: //github.com/vatsank?tab=repositories
 
  [node](https: //drive.google.com/file/d/1S292wosYximK0TrcX8joDDU5GEIXGvmH/view) 
 
